@@ -1,0 +1,1 @@
+/home/summer/.emacs.d/straight/repos/evil-collection/modes/evil-ghostel/evil-collection-evil-ghostel.el

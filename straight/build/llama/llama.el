@@ -1,0 +1,1 @@
+/home/summer/.emacs.d/straight/repos/llama/llama.el

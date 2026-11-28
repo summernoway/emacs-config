@@ -1,0 +1,1 @@
+/home/summer/.emacs.d/straight/repos/evil-collection/modes/fzfa/evil-collection-fzfa.el

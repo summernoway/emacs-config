@@ -1,0 +1,1 @@
+/home/summer/.emacs.d/straight/repos/evil-collection/modes/agent-shell-manager/evil-collection-agent-shell-manager.el

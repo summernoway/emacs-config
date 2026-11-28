@@ -1,0 +1,1 @@
+/home/summer/.emacs.d/straight/repos/emacs-theme-gruvbox/gruvbox-theme.el
