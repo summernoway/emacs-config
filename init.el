@@ -1,4 +1,7 @@
 ;; -*- lexical-binding: t; -*-
+(setq make-backup-files nil)
+(setq auto-save-default nil)
+
 (org-babel-load-file
  (expand-file-name
   "config.org"
