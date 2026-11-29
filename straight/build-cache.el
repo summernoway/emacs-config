@@ -3,7 +3,7 @@
 
 "31.1"
 
-#s(hash-table test equal data ("straight" ("2026-11-28 17:15:02" ("emacs") (:type git :host github :repo "radian-software/straight.el" :files ("straight*.el") :branch "main" :package "straight" :local-repo "straight.el")) "org-elpa" ("2026-11-28 17:15:02" nil (:local-repo nil :package "org-elpa" :type git)) "melpa" ("2026-11-28 17:15:04" nil (:type git :host github :repo "melpa/melpa" :build nil :package "melpa" :local-repo "melpa")) "gnu-elpa-mirror" ("2026-11-28 17:15:05" nil (:type git :host github :repo "emacs-straight/gnu-elpa-mirror" :build nil :package "gnu-elpa-mirror" :local-repo "gnu-elpa-mirror")) "use-package" ("2026-11-28 17:15:07" ("emacs" "bind-key") (:type git :host github :repo "emacs-straight/use-package" :files ("*" (:exclude ".git")) :package "use-package" :local-repo "use-package")) "bind-key" ("2026-11-28 17:15:06" ("emacs") (:type git :host github :repo "emacs-straight/bind-key" :files ("*" (:exclude ".git")) :package "bind-key" :local-repo "bind-key")) "evil" ("2026-11-28 17:20:13" ("emacs" "cl-lib" "goto-chg" "nadvice") (:type git :files (:defaults "doc/build/texinfo/evil.texi" (:exclude "evil-test-helpers.el") "evil-pkg.el") :host github :repo "emacs-evil/evil" :package "evil" :local-repo "evil")) "nongnu-elpa" ("2026-11-28 17:20:10" nil (:type git :repo "https://github.com/emacsmirror/nongnu_elpa.git" :depth (full single-branch) :local-repo "nongnu-elpa" :build nil :package "nongnu-elpa")) "el-get" ("2026-11-28 17:20:11" nil (:type git :host github :repo "dimitri/el-get" :build nil :package "el-get" :local-repo "el-get")) "emacsmirror-mirror" ("2026-11-28 17:20:12" nil (:type git :host github :repo "emacs-straight/emacsmirror-mirror" :build nil :package "emacsmirror-mirror" :local-repo "emacsmirror-mirror")) "goto-chg" ("2026-11-28 17:20:12" ("emacs") (:type git :host github :repo "emacs-evil/goto-chg" :package "goto-chg" :local-repo "goto-chg")) "evil-collection" ("2026-11-28 17:45:02" ("emacs" "evil") (:type git :files (:defaults "modes" "evil-collection-pkg.el") :host github :repo "emacs-evil/evil-collection" :package "evil-collection" :local-repo "evil-collection")) "evil-tutor" ("2026-11-28 17:45:03" ("evil") (:type git :files (:defaults "tutor.txt" "evil-tutor-pkg.el") :host github :repo "syl20bnr/evil-tutor" :package "evil-tutor" :local-repo "evil-tutor")) "gruvbox-theme" ("2026-11-28 17:50:02" ("autothemer") (:type git :host github :repo "greduan/emacs-theme-gruvbox" :package "gruvbox-theme" :local-repo "emacs-theme-gruvbox")) "autothemer" ("2026-11-28 17:50:01" ("dash" "emacs") (:type git :host github :repo "ocodo/autothemer" :package "autothemer" :local-repo "autothemer")) "dash" ("2026-11-28 17:50:01" ("emacs") (:type git :files ("dash.el" "dash.texi" "dash-pkg.el") :host github :repo "magnars/dash.el" :package "dash" :local-repo "dash.el")) "general" ("2026-11-28 18:08:38" ("emacs" "cl-lib") (:type git :host github :repo "noctuid/general.el" :package "general" :local-repo "general.el")) "which-key" ("2026-11-28 18:40:16" ("emacs") (:type git :host github :repo "emacs-straight/which-key" :files ("*" (:exclude ".git")) :package "which-key" :local-repo "which-key")) "indent-guide" ("2026-11-28 18:42:45" nil (:type git :host github :repo "zk-phi/indent-guide" :package "indent-guide" :local-repo "indent-guide")) "ebuild-mode" ("2026-11-28 20:19:57" ("emacs") (:repo "https://anongit.gentoo.org/git/proj/ebuild-mode.git" :package "ebuild-mode" :type git :local-repo "ebuild-mode")) "nix-mode" ("2026-11-28 20:20:05" ("emacs" "magit-section" "reformatter" "transient") (:type git :files (:defaults (:exclude "nix-company.el" "nix-mode-mmm.el") "nix-mode-pkg.el") :host github :repo "NixOS/nix-mode" :package "nix-mode" :local-repo "nix-mode")) "magit-section" ("2026-11-28 20:20:03" ("emacs" "compat" "cond-let" "llama" "seq") (:type git :files ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el") :host github :repo "magit/magit" :package "magit-section" :local-repo "magit")) "compat" ("2026-11-28 20:20:01" ("emacs") (:type git :host github :repo "emacs-straight/compat" :files ("*" (:exclude ".git")) :package "compat" :local-repo "compat")) "cond-let" ("2026-11-28 20:20:01" ("emacs") (:type git :host github :repo "tarsius/cond-let" :package "cond-let" :local-repo "cond-let")) "llama" ("2026-11-28 20:20:02" ("emacs" "compat") (:type git :files ("llama.el" ".dir-locals.el" "llama-pkg.el") :host github :repo "tarsius/llama" :package "llama" :local-repo "llama")) "seq" ("2026-11-28 20:20:03" nil (:type git :host github :repo "emacs-straight/seq" :files ("*" (:exclude ".git")) :package "seq" :local-repo "seq")) "reformatter" ("2026-11-28 20:20:04" ("emacs") (:type git :host github :repo "purcell/emacs-reformatter" :package "reformatter" :local-repo "emacs-reformatter")) "transient" ("2026-11-28 20:20:05" ("emacs" "compat" "cond-let" "llama" "seq") (:type git :host github :repo "magit/transient" :package "transient" :local-repo "transient")) "toc-org" ("2026-11-28 20:27:29" nil (:type git :host github :repo "snosov1/toc-org" :package "toc-org" :local-repo "toc-org")) "org-bullets" ("2026-11-28 20:27:30" nil (:type git :host github :repo "integral-dw/org-bullets" :package "org-bullets" :local-repo "org-bullets"))))
+#s(hash-table test equal data ("straight" ("2026-11-28 17:15:02" ("emacs") (:type git :host github :repo "radian-software/straight.el" :files ("straight*.el") :branch "main" :package "straight" :local-repo "straight.el")) "org-elpa" ("2026-11-28 17:15:02" nil (:local-repo nil :package "org-elpa" :type git)) "melpa" ("2026-11-28 17:15:04" nil (:type git :host github :repo "melpa/melpa" :build nil :package "melpa" :local-repo "melpa")) "gnu-elpa-mirror" ("2026-11-28 17:15:05" nil (:type git :host github :repo "emacs-straight/gnu-elpa-mirror" :build nil :package "gnu-elpa-mirror" :local-repo "gnu-elpa-mirror")) "use-package" ("2026-11-28 17:15:07" ("emacs" "bind-key") (:type git :host github :repo "emacs-straight/use-package" :files ("*" (:exclude ".git")) :package "use-package" :local-repo "use-package")) "bind-key" ("2026-11-28 17:15:06" ("emacs") (:type git :host github :repo "emacs-straight/bind-key" :files ("*" (:exclude ".git")) :package "bind-key" :local-repo "bind-key")) "evil" ("2026-11-28 17:20:13" ("emacs" "cl-lib" "goto-chg" "nadvice") (:type git :files (:defaults "doc/build/texinfo/evil.texi" (:exclude "evil-test-helpers.el") "evil-pkg.el") :host github :repo "emacs-evil/evil" :package "evil" :local-repo "evil")) "nongnu-elpa" ("2026-11-28 17:20:10" nil (:type git :repo "https://github.com/emacsmirror/nongnu_elpa.git" :depth (full single-branch) :local-repo "nongnu-elpa" :build nil :package "nongnu-elpa")) "el-get" ("2026-11-28 17:20:11" nil (:type git :host github :repo "dimitri/el-get" :build nil :package "el-get" :local-repo "el-get")) "emacsmirror-mirror" ("2026-11-28 17:20:12" nil (:type git :host github :repo "emacs-straight/emacsmirror-mirror" :build nil :package "emacsmirror-mirror" :local-repo "emacsmirror-mirror")) "goto-chg" ("2026-11-28 17:20:12" ("emacs") (:type git :host github :repo "emacs-evil/goto-chg" :package "goto-chg" :local-repo "goto-chg")) "evil-collection" ("2026-11-28 17:45:02" ("emacs" "evil") (:type git :files (:defaults "modes" "evil-collection-pkg.el") :host github :repo "emacs-evil/evil-collection" :package "evil-collection" :local-repo "evil-collection")) "evil-tutor" ("2026-11-28 17:45:03" ("evil") (:type git :files (:defaults "tutor.txt" "evil-tutor-pkg.el") :host github :repo "syl20bnr/evil-tutor" :package "evil-tutor" :local-repo "evil-tutor")) "gruvbox-theme" ("2026-11-28 17:50:02" ("autothemer") (:type git :host github :repo "greduan/emacs-theme-gruvbox" :package "gruvbox-theme" :local-repo "emacs-theme-gruvbox")) "autothemer" ("2026-11-28 17:50:01" ("dash" "emacs") (:type git :host github :repo "ocodo/autothemer" :package "autothemer" :local-repo "autothemer")) "dash" ("2026-11-28 17:50:01" ("emacs") (:type git :files ("dash.el" "dash.texi" "dash-pkg.el") :host github :repo "magnars/dash.el" :package "dash" :local-repo "dash.el")) "general" ("2026-11-28 18:08:38" ("emacs" "cl-lib") (:type git :host github :repo "noctuid/general.el" :package "general" :local-repo "general.el")) "which-key" ("2026-11-28 18:40:16" ("emacs") (:type git :host github :repo "emacs-straight/which-key" :files ("*" (:exclude ".git")) :package "which-key" :local-repo "which-key")) "indent-guide" ("2026-11-28 18:42:45" nil (:type git :host github :repo "zk-phi/indent-guide" :package "indent-guide" :local-repo "indent-guide")) "ebuild-mode" ("2026-11-28 20:19:57" ("emacs") (:repo "https://anongit.gentoo.org/git/proj/ebuild-mode.git" :package "ebuild-mode" :type git :local-repo "ebuild-mode")) "nix-mode" ("2026-11-28 20:20:05" ("emacs" "magit-section" "reformatter" "transient") (:type git :files (:defaults (:exclude "nix-company.el" "nix-mode-mmm.el") "nix-mode-pkg.el") :host github :repo "NixOS/nix-mode" :package "nix-mode" :local-repo "nix-mode")) "magit-section" ("2026-11-28 20:20:03" ("emacs" "compat" "cond-let" "llama" "seq") (:type git :files ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el") :host github :repo "magit/magit" :package "magit-section" :local-repo "magit")) "compat" ("2026-11-28 20:20:01" ("emacs") (:type git :host github :repo "emacs-straight/compat" :files ("*" (:exclude ".git")) :package "compat" :local-repo "compat")) "cond-let" ("2026-11-28 20:20:01" ("emacs") (:type git :host github :repo "tarsius/cond-let" :package "cond-let" :local-repo "cond-let")) "llama" ("2026-11-28 20:20:02" ("emacs" "compat") (:type git :files ("llama.el" ".dir-locals.el" "llama-pkg.el") :host github :repo "tarsius/llama" :package "llama" :local-repo "llama")) "seq" ("2026-11-28 20:20:03" nil (:type git :host github :repo "emacs-straight/seq" :files ("*" (:exclude ".git")) :package "seq" :local-repo "seq")) "reformatter" ("2026-11-28 20:20:04" ("emacs") (:type git :host github :repo "purcell/emacs-reformatter" :package "reformatter" :local-repo "emacs-reformatter")) "transient" ("2026-11-28 20:20:05" ("emacs" "compat" "cond-let" "llama" "seq") (:type git :host github :repo "magit/transient" :package "transient" :local-repo "transient")) "toc-org" ("2026-11-28 20:27:29" nil (:type git :host github :repo "snosov1/toc-org" :package "toc-org" :local-repo "toc-org")) "org-bullets" ("2026-11-28 20:27:30" nil (:type git :host github :repo "integral-dw/org-bullets" :package "org-bullets" :local-repo "org-bullets")) "sudo-edit" ("2026-11-29 00:48:44" ("emacs" "cl-lib") (:type git :host github :repo "nflath/sudo-edit" :package "sudo-edit" :local-repo "sudo-edit")) "counsel" ("2026-11-29 01:01:53" ("emacs" "ivy" "swiper") (:type git :files ("counsel.el" "counsel-pkg.el") :host github :repo "abo-abo/swiper" :package "counsel" :local-repo "swiper")) "ivy" ("2026-11-29 01:01:53" ("emacs") (:files (:defaults "doc/ivy-help.org" (:exclude "swiper.el" "counsel.el" "ivy-hydra.el" "ivy-avy.el") "ivy-pkg.el") :package "ivy" :local-repo "swiper" :type git :repo "abo-abo/swiper" :host github)) "swiper" ("2026-11-29 01:01:53" ("emacs" "ivy") (:files ("swiper.el" "swiper-pkg.el") :package "swiper" :local-repo "swiper" :type git :repo "abo-abo/swiper" :host github)) "all-the-icons-ivy-rich" ("2026-11-29 01:01:56" ("emacs" "ivy-rich" "all-the-icons") (:type git :host github :repo "seagle0128/all-the-icons-ivy-rich" :package "all-the-icons-ivy-rich" :local-repo "all-the-icons-ivy-rich")) "ivy-rich" ("2026-11-29 01:01:54" ("emacs" "ivy") (:type git :host github :repo "Yevgnen/ivy-rich" :package "ivy-rich" :local-repo "ivy-rich")) "all-the-icons" ("2026-11-29 01:01:56" ("emacs") (:type git :files (:defaults "data" "all-the-icons-pkg.el") :host github :repo "domtronn/all-the-icons.el" :package "all-the-icons" :local-repo "all-the-icons.el"))))
 
 #s(hash-table test equal data ("straight" ((straight-autoloads straight straight-x straight-ert-print-hack) (autoload 'straight-remove-unused-repos "straight" "Remove unused repositories from the repos and build directories.
 A repo is considered \"unused\" if it was not explicitly requested via
@@ -1756,10 +1756,465 @@ evaluate the variable `org-bullets-mode'.
 The mode's hook is called both when the mode is enabled and when it is
 disabled.
 
-(fn &optional ARG)" t) (register-definition-prefixes "org-bullets" '("org-bullets-")) (provide 'org-bullets-autoloads))))
+(fn &optional ARG)" t) (register-definition-prefixes "org-bullets" '("org-bullets-")) (provide 'org-bullets-autoloads)) "sudo-edit" ((sudo-edit-autoloads sudo-edit) (autoload 'sudo-edit-set-header "sudo-edit" "*Display a warning in header line of the current buffer.
+This function is suitable to add to `find-file-hook' and `dired-file-hook'.") (defvar sudo-edit-indicator-mode nil "Non-nil if Sudo-Edit-Indicator mode is enabled.
+See the `sudo-edit-indicator-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `sudo-edit-indicator-mode'.") (custom-autoload 'sudo-edit-indicator-mode "sudo-edit" nil) (autoload 'sudo-edit-indicator-mode "sudo-edit" "Indicates editing as root by displaying a message in the header line.
 
-#s(hash-table test eq data (org-elpa #s(hash-table test equal data (version (16 "https://github.com/emacs-straight/org-mode.git") "use-package" nil "bind-key" nil "evil" nil "cl-lib" nil "goto-chg" nil "evil-collection" nil "evil-tutor" nil "gruvbox-theme" nil "autothemer" nil "dash" nil "general" nil "which-key" nil "indent-guide" nil "ebuild-mode" nil "nix-mode" nil "magit-section" nil "compat" nil "cond-let" nil "llama" nil "seq" nil "reformatter" nil "transient" nil "toc-org" nil "org-bullets" nil)) melpa #s(hash-table test equal data (version 3 "use-package" nil "bind-key" nil "evil" (evil :type git :files (:defaults "doc/build/texinfo/evil.texi" (:exclude "evil-test-helpers.el") "evil-pkg.el") :host github :repo "emacs-evil/evil") "cl-lib" nil "goto-chg" (goto-chg :type git :host github :repo "emacs-evil/goto-chg") "evil-collection" (evil-collection :type git :files (:defaults "modes" "evil-collection-pkg.el") :host github :repo "emacs-evil/evil-collection") "evil-tutor" (evil-tutor :type git :files (:defaults "tutor.txt" "evil-tutor-pkg.el") :host github :repo "syl20bnr/evil-tutor") "gruvbox-theme" (gruvbox-theme :type git :host github :repo "greduan/emacs-theme-gruvbox") "autothemer" (autothemer :type git :host github :repo "ocodo/autothemer") "dash" (dash :type git :files ("dash.el" "dash.texi" "dash-pkg.el") :host github :repo "magnars/dash.el") "general" (general :type git :host github :repo "noctuid/general.el") "which-key" nil "indent-guide" (indent-guide :type git :host github :repo "zk-phi/indent-guide") "ebuild-mode" nil "nix-mode" (nix-mode :type git :files (:defaults (:exclude "nix-company.el" "nix-mode-mmm.el") "nix-mode-pkg.el") :host github :repo "NixOS/nix-mode") "magit-section" (magit-section :type git :files ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el") :host github :repo "magit/magit") "compat" nil "cond-let" (cond-let :type git :host github :repo "tarsius/cond-let") "llama" (llama :type git :files ("llama.el" ".dir-locals.el" "llama-pkg.el") :host github :repo "tarsius/llama") "seq" nil "reformatter" (reformatter :type git :host github :repo "purcell/emacs-reformatter") "transient" (transient :type git :host github :repo "magit/transient") "toc-org" (toc-org :type git :host github :repo "snosov1/toc-org") "org-bullets" (org-bullets :type git :host github :repo "integral-dw/org-bullets"))) gnu-elpa-mirror #s(hash-table test equal data (version 3 "use-package" (use-package :type git :host github :repo "emacs-straight/use-package" :files ("*" (:exclude ".git"))) "bind-key" (bind-key :type git :host github :repo "emacs-straight/bind-key" :files ("*" (:exclude ".git"))) "cl-lib" nil "which-key" (which-key :type git :host github :repo "emacs-straight/which-key" :files ("*" (:exclude ".git"))) "ebuild-mode" nil "compat" (compat :type git :host github :repo "emacs-straight/compat" :files ("*" (:exclude ".git"))) "seq" (seq :type git :host github :repo "emacs-straight/seq" :files ("*" (:exclude ".git"))))) nongnu-elpa #s(hash-table test equal data (version (5 "https://github.com/emacsmirror/nongnu_elpa.git") "cl-lib" nil "ebuild-mode" (ebuild-mode :repo "https://anongit.gentoo.org/git/proj/ebuild-mode.git"))) el-get #s(hash-table test equal data (version 2 "cl-lib" nil)) emacsmirror-mirror #s(hash-table test equal data (version 2 "cl-lib" nil))))
+This is a global minor mode.  If called interactively, toggle the
+`Sudo-Edit-Indicator mode' mode.  If the prefix argument is positive,
+enable the mode, and if it is zero or negative, disable the mode.
 
-("org-bullets" "toc-org" "transient" "reformatter" "seq" "llama" "cond-let" "compat" "magit-section" "nix-mode" "ebuild-mode" "general" "which-key" "dash" "autothemer" "gruvbox-theme" "indent-guide" "evil-tutor" "evil-collection" "nadvice" "goto-chg" "cl-lib" "evil" "bind-key" "use-package" "emacsmirror-mirror" "el-get" "nongnu-elpa" "gnu-elpa-mirror" "melpa" "org-elpa" "emacs" "straight")
+If called from Lisp, toggle the mode if ARG is `toggle'.  Enable the
+mode if ARG is nil, omitted, or is a positive number.  Disable the mode
+if ARG is a negative number.
+
+To check whether the minor mode is enabled in the current buffer,
+evaluate `(default-value \\='sudo-edit-indicator-mode)'.
+
+The mode's hook is called both when the mode is enabled and when it is
+disabled.
+
+(fn &optional ARG)" t) (autoload 'sudo-edit "sudo-edit" "Edit currently visited file as another user, by default `sudo-edit-user'.
+
+With a prefix ARG prompt for a file to visit.  Will also prompt
+for a file to visit if current buffer is not visiting a file.
+
+(fn &optional ARG)" t) (autoload 'sudo-edit-find-file "sudo-edit" "Edit FILENAME as another user, by default `sudo-edit-user'.
+
+(fn FILENAME)" t) (register-definition-prefixes "sudo-edit" '("sudo-edit-")) (provide 'sudo-edit-autoloads)) "ivy" ((ivy-autoloads ivy ivy-overlay ivy-faces colir) (register-definition-prefixes "colir" '("colir-")) (autoload 'ivy-resume "ivy" "Resume the last completion session, or SESSION if non-nil.
+With a prefix arg, try to restore a recorded completion session,
+if one exists.
+
+(fn &optional SESSION)" t) (autoload 'ivy-read "ivy" "Read a string in the minibuffer, with completion.
+
+PROMPT is a string, normally ending in a colon and a space.
+`ivy-count-format' is prepended to PROMPT during completion.
+
+COLLECTION is either a list of strings, a function, an alist, or
+a hash table, supplied for `minibuffer-completion-table'.
+
+PREDICATE is applied to filter out the COLLECTION immediately.
+This argument is for compatibility with `completing-read'.
+
+When REQUIRE-MATCH is non-nil, only members of COLLECTION can be
+selected.  It can also be a lambda.
+
+If INITIAL-INPUT is non-nil, then insert that input in the
+minibuffer initially.
+
+HISTORY is a name of a variable to hold the completion session
+history.
+
+KEYMAP is composed with `ivy-minibuffer-map'.
+
+PRESELECT, when non-nil, determines which one of the candidates
+matching INITIAL-INPUT to select initially.  An integer stands
+for the position of the desired candidate in the collection,
+counting from zero.  Otherwise, use the first occurrence of
+PRESELECT in the collection.  Comparison is first done with
+`equal'.  If that fails, and when applicable, match PRESELECT as
+a regular expression.
+
+DEF is for compatibility with `completing-read'.
+
+UPDATE-FN is called each time the candidate list is re-displayed.
+
+When SORT is non-nil, `ivy-sort-functions-alist' determines how
+to sort candidates before displaying them.
+
+ACTION is a function to call after selecting a candidate.
+It takes one argument, the selected candidate. If COLLECTION is
+an alist, the argument is a cons cell, otherwise it's a string.
+
+MULTI-ACTION, when non-nil, is called instead of ACTION when
+there are marked candidates. It takes the list of candidates as
+its only argument. When it's nil, ACTION is called on each marked
+candidate.
+
+UNWIND is a function of no arguments to call before exiting.
+
+RE-BUILDER is a function transforming input text into a regex
+pattern.
+
+MATCHER is a function which can override how candidates are
+filtered based on user input.  It takes a regex pattern and a
+list of candidates, and returns the list of matching candidates.
+
+DYNAMIC-COLLECTION is a boolean specifying whether the list of
+candidates is updated after each input by calling COLLECTION.
+
+EXTRA-PROPS is a plist that can be used to store
+collection-specific session-specific data.
+
+CALLER is a symbol to uniquely identify the caller to `ivy-read'.
+It is used, along with COLLECTION, to determine which
+customizations apply to the current completion session.
+
+(fn PROMPT COLLECTION &key PREDICATE REQUIRE-MATCH INITIAL-INPUT HISTORY PRESELECT DEF KEYMAP UPDATE-FN SORT ACTION MULTI-ACTION UNWIND RE-BUILDER MATCHER DYNAMIC-COLLECTION EXTRA-PROPS CALLER)") (autoload 'ivy-completing-read "ivy" "Read a string in the minibuffer, with completion.
+
+This interface conforms to `completing-read' and can be used for
+`completing-read-function'.
+
+PROMPT is a string that normally ends in a colon and a space.
+COLLECTION is either a list of strings, an alist, an obarray, or a hash table.
+PREDICATE limits completion to a subset of COLLECTION.
+REQUIRE-MATCH is a boolean value or a symbol.  See `completing-read'.
+INITIAL-INPUT is a string inserted into the minibuffer initially.
+HISTORY is a list of previously selected inputs.
+DEF is the default value.
+INHERIT-INPUT-METHOD is currently ignored.
+
+(fn PROMPT COLLECTION &optional PREDICATE REQUIRE-MATCH INITIAL-INPUT HISTORY DEF INHERIT-INPUT-METHOD)") (defvar ivy-mode nil "Non-nil if ivy mode is enabled.
+See the `ivy-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `ivy-mode'.") (custom-autoload 'ivy-mode "ivy" nil) (autoload 'ivy-mode "ivy" "Toggle Ivy mode on or off.
+Turn Ivy mode on if ARG is positive, off otherwise.
+Turning on Ivy mode sets `completing-read-function' to
+`ivy-completing-read'.
+
+Global bindings:
+\\{ivy-mode-map}
+
+Minibuffer bindings:
+\\{ivy-minibuffer-map}
+
+(fn &optional ARG)" t) (autoload 'ivy-switch-buffer "ivy" "Switch to another buffer." t) (autoload 'ivy-switch-view "ivy" "Switch to one of the window views stored by `ivy-push-view'." t) (autoload 'ivy-switch-buffer-other-window "ivy" "Switch to another buffer in another window." t) (register-definition-prefixes "ivy" '("ivy-" "with-ivy-window")) (register-definition-prefixes "ivy-overlay" '("ivy-")) (provide 'ivy-autoloads)) "swiper" ((swiper-autoloads swiper) (autoload 'swiper-avy "swiper" "Jump to one of the current swiper candidates with `avy'." t) (autoload 'swiper-backward "swiper" "`isearch-backward' with an overview.
+When non-nil, INITIAL-INPUT is the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'swiper-thing-at-point "swiper" "`swiper' with `ivy-thing-at-point'." t) (autoload 'swiper-all-thing-at-point "swiper" "`swiper-all' with `ivy-thing-at-point'." t) (autoload 'swiper "swiper" "`isearch-forward' with an overview.
+When non-nil, INITIAL-INPUT is the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'swiper-all "swiper" "Run `swiper' for all open buffers.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'swiper-isearch "swiper" "A `swiper' that's not line-based.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'swiper-isearch-backward "swiper" "Like `swiper-isearch' but the first result is before the point.
+
+(fn &optional INITIAL-INPUT)" t) (register-definition-prefixes "swiper" '("swiper-")) (provide 'swiper-autoloads)) "counsel" ((counsel-autoloads counsel) (autoload 'counsel-company "counsel" "Complete using `company-candidates'." t) (autoload 'counsel-irony "counsel" "Inline C/C++ completion using Irony." t) (autoload 'counsel-describe-variable "counsel" "Forward to `describe-variable'.
+
+Variables declared using `defcustom' are highlighted according to
+`ivy-highlight-face'." t) (autoload 'counsel-describe-function "counsel" "Forward to `describe-function'.
+
+Interactive functions (i.e., commands) are highlighted according
+to `ivy-highlight-face'." t) (autoload 'counsel-describe-symbol "counsel" "Forward to `describe-symbol'." t) (autoload 'counsel-set-variable "counsel" "Set a variable SYM, with completion.
+
+When the selected variable is a `defcustom' with the type boolean
+or radio, offer completion of all possible values.
+
+Otherwise, offer a variant of `eval-expression', with the initial
+input corresponding to the chosen variable.
+
+With a prefix arg, restrict list to variables defined using
+`defcustom'.
+
+(fn SYM)" t) (autoload 'counsel-apropos "counsel" "Show all matching symbols.
+See `apropos' for further information on what is considered
+a symbol and how to search for them." t) (autoload 'counsel-info-lookup-symbol "counsel" "Forward SYMBOL to `info-lookup-symbol' with ivy completion.
+With prefix arg MODE a query for the symbol help mode is offered.
+
+(fn SYMBOL &optional MODE)" t) (autoload 'counsel-M-x "counsel" "Ivy version of `execute-extended-command'.
+Optional INITIAL-INPUT is the initial input in the minibuffer.
+This function integrates with either the `amx' or `smex' package when
+available, in that order of precedence; see `counsel-M-x-collection'.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-command-history "counsel" "Show the history of commands." t) (autoload 'counsel-load-library "counsel" "Load a selected the Emacs Lisp library.
+The libraries are offered from `load-path'." t) (autoload 'counsel-find-library "counsel" "Visit a selected the Emacs Lisp library.
+The libraries are offered from `load-path'." t) (autoload 'counsel-load-theme "counsel" "Forward to `load-theme'.
+Usable with `ivy-resume', `ivy-next-line-and-call' and
+`ivy-previous-line-and-call'." t) (autoload 'counsel-descbinds "counsel" "Show a list of all defined keys and their definitions.
+If non-nil, show only bindings that start with PREFIX.
+BUFFER defaults to the current one.
+
+(fn &optional PREFIX BUFFER)" t) (autoload 'counsel-describe-face "counsel" "Completion for `describe-face'." t) (autoload 'counsel-faces "counsel" "Complete faces with preview.
+Actions are provided by default for describing or customizing the
+selected face." t) (autoload 'counsel-minor "counsel" "Enable or disable minor mode.
+
+Disabled minor modes are prefixed with \"+\", and
+selecting one of these will enable it.
+Enabled minor modes are prefixed with \"-\", and
+selecting one of these will enable it.
+
+Additional actions:\\<ivy-minibuffer-map>
+
+  \\[ivy-dispatching-done] d: Go to minor mode definition
+  \\[ivy-dispatching-done] h: Describe minor mode" t) (autoload 'counsel-major "counsel" nil t) (autoload 'counsel-git "counsel" "Find file in the current Git repository.
+INITIAL-INPUT can be given as the initial minibuffer input.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-git-grep "counsel" "Grep for a string in the current Git repository.
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+When CMD is a string, use it as a \"git grep\" command.
+When CMD is non-nil, prompt for a specific \"git grep\" command.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY CMD)" t) (autoload 'counsel-git-stash "counsel" "Search through all available git stashes." t) (autoload 'counsel-git-change-worktree "counsel" "Find the file corresponding to the current buffer on a different worktree." t) (autoload 'counsel-git-checkout "counsel" "Call the \"git checkout\" command." t) (autoload 'counsel-git-log "counsel" "Call the \"git log --grep\" shell command." t) (autoload 'counsel-find-file "counsel" "Forward to `find-file'.
+When INITIAL-INPUT is non-nil, use it in the minibuffer during completion.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY)" t) (autoload 'counsel-dired "counsel" "Forward to `dired'.
+When INITIAL-INPUT is non-nil, use it in the minibuffer during completion.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-recentf "counsel" "Find a file on `recentf-list'." t) (autoload 'counsel-buffer-or-recentf "counsel" "Find a buffer visiting a file or file on `recentf-list'." t) (autoload 'counsel-bookmark "counsel" "Forward to `bookmark-jump' or `bookmark-set' if bookmark doesn't exist." t) (autoload 'counsel-bookmarked-directory "counsel" "Ivy interface for bookmarked directories.
+
+With a prefix argument, this command creates a new bookmark which points
+to the current value of `default-directory'." t) (autoload 'counsel-file-register "counsel" "Search file in register.
+
+You cannot use Emacs' normal register commands to create file
+registers.  Instead you must use the `set-register' function like
+so: `(set-register ?i \"/home/eric/.emacs.d/init.el\")'.  Now you
+can use `C-x r j i' to open that file." t) (autoload 'counsel-locate-action-extern "counsel" "Pass X to `xdg-open' or equivalent command via the shell.
+
+(fn X)" t) (autoload 'counsel-locate "counsel" "Call a \"locate\" style shell command.
+INITIAL-INPUT can be given as the initial minibuffer input.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-tracker "counsel" nil t) (autoload 'counsel-fzf "counsel" "Open a file using the fzf shell command.
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+FZF-PROMPT, if non-nil, is passed as `ivy-read' prompt argument.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY FZF-PROMPT)" t) (autoload 'counsel-dpkg "counsel" "Call the \"dpkg\" shell command." t) (autoload 'counsel-rpm "counsel" "Call the \"rpm\" shell command." t) (autoload 'counsel-file-jump "counsel" "Jump to a file below the current directory.
+List all files within the current directory or any of its sub-directories.
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY)" t) (autoload 'counsel-dired-jump "counsel" "Jump to a directory (see `dired-jump') below the current directory.
+List all sub-directories within the current directory.
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY)" t) (autoload 'counsel-ag "counsel" "Grep for a string in a root directory using `ag'.
+
+By default, the root directory is the first directory containing
+a .git subdirectory.
+
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+EXTRA-AG-ARGS, if non-nil, is appended to `counsel-ag-base-command'.
+AG-PROMPT, if non-nil, is passed as `ivy-read' prompt argument.
+CALLER is passed to `ivy-read'.
+
+With a `\\[universal-argument]' prefix argument, prompt for INITIAL-DIRECTORY.
+With a `\\[universal-argument] \\[universal-argument]' prefix argument, prompt additionally for EXTRA-AG-ARGS.
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY EXTRA-AG-ARGS AG-PROMPT &key CALLER)" t) (autoload 'counsel-pt "counsel" "Grep for a string in the current directory using pt.
+INITIAL-INPUT can be given as the initial minibuffer input.
+This uses `counsel-ag' with `counsel-pt-base-command' instead of
+`counsel-ag-base-command'.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-ack "counsel" "Grep for a string in the current directory using ack.
+INITIAL-INPUT can be given as the initial minibuffer input.
+This uses `counsel-ag' with `counsel-ack-base-command' replacing
+`counsel-ag-base-command'.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-rg "counsel" "Grep for a string in the current directory using `rg'.
+INITIAL-INPUT can be given as the initial minibuffer input.
+INITIAL-DIRECTORY, if non-nil, is used as the root directory for search.
+EXTRA-RG-ARGS string, if non-nil, is appended to `counsel-rg-base-command'.
+RG-PROMPT, if non-nil, is passed as `ivy-read' prompt argument.
+
+Example input with inclusion and exclusion file patterns:
+    require i -- -g*.el
+
+(fn &optional INITIAL-INPUT INITIAL-DIRECTORY EXTRA-RG-ARGS RG-PROMPT)" t) (autoload 'counsel-grep "counsel" "Grep for a string in the file visited by the current buffer.
+When non-nil, INITIAL-INPUT is the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-grep-backward "counsel" "Grep for a string in the file visited by the current buffer going
+backward similar to `swiper-backward'. When non-nil, INITIAL-INPUT is
+the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-grep-or-swiper "counsel" "Call `swiper' for small buffers and `counsel-grep' for large ones.
+When non-nil, INITIAL-INPUT is the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-grep-or-swiper-backward "counsel" "Call `swiper-backward' for small buffers and `counsel-grep-backward' for
+large ones.  When non-nil, INITIAL-INPUT is the initial search pattern.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel-recoll "counsel" "Search for a string in the recoll database.
+You'll be given a list of files that match.
+Selecting a file will launch `swiper' for that file.
+INITIAL-INPUT can be given as the initial minibuffer input.
+
+(fn &optional INITIAL-INPUT)" t) (autoload 'counsel--org-get-tags "counsel") (autoload 'counsel-org-tag "counsel" "Add or remove tags in `org-mode'." t) (autoload 'counsel-org-tag-agenda "counsel" "Set tags for the current agenda item." t) (defalias 'counsel-org-goto #'counsel-outline) (autoload 'counsel-org-goto-all "counsel" "Go to a different location in any org file." t) (autoload 'counsel-org-file "counsel" "Browse all attachments for current Org file." t) (autoload 'counsel-org-entity "counsel" "Complete Org entities using Ivy." t) (autoload 'counsel-org-capture "counsel" "Capture something." t) (autoload 'counsel-org-agenda-headlines "counsel" "Choose from headers of `org-mode' files in the agenda." t) (autoload 'counsel-org-link "counsel" "Insert a link to an headline with completion." t) (autoload 'counsel-mark-ring "counsel" "Browse `mark-ring' interactively.
+Obeys `widen-automatically', which see." t) (autoload 'counsel-evil-marks "counsel" "Ivy replacement for `evil-show-marks'.
+By default, this function respects `counsel-evil-marks-exclude-registers'.
+When ARG is non-nil, display all active evil registers.
+
+(fn &optional ARG)" t) (autoload 'counsel-package "counsel" "Install or delete packages.
+
+Packages not currently installed are prefixed with \"+\", and
+selecting one of these will try to install it.
+Packages currently installed are prefixed with \"-\", and
+selecting one of these will try to delete it.
+
+Additional actions:\\<ivy-minibuffer-map>
+
+  \\[ivy-dispatching-done] d: Describe package
+  \\[ivy-dispatching-done] h: Visit package's homepage" t) (autoload 'counsel-tmm "counsel" "Text-mode emulation of looking and choosing from a menu bar." t) (autoload 'counsel-yank-pop "counsel" "Ivy replacement for `yank-pop'.
+With a plain prefix argument (\\[universal-argument]),
+temporarily toggle the value of `counsel-yank-pop-after-point'.
+Any other value of ARG has the same meaning as in `yank-pop', but
+`counsel-yank-pop-preselect-last' determines its default value.
+See also `counsel-yank-pop-filter' for how to filter candidates.
+
+Note: Duplicate elements of `kill-ring' are always deleted.
+
+(fn &optional ARG)" t) (autoload 'counsel-register "counsel" "Interactively choose a register." t) (autoload 'counsel-evil-registers "counsel" "Ivy replacement for `evil-show-registers'." t) (autoload 'counsel-imenu "counsel" "Jump to a buffer position indexed by imenu." t) (autoload 'counsel-list-processes "counsel" "Offer completion for `process-list'.
+The default action deletes the selected process.
+An extra action allows to switch to the process buffer." t) (autoload 'counsel-minibuffer-history "counsel" "Browse minibuffer history." t) (autoload 'counsel-esh-history "counsel" "Browse Eshell history." t) (autoload 'counsel-shell-history "counsel" "Browse shell history." t) (autoload 'counsel-slime-repl-history "counsel" "Browse Slime REPL history." t) (autoload 'counsel-hydra-heads "counsel" "Call a head of the current/last hydra." t) (autoload 'counsel-semantic "counsel" "Jump to a semantic tag in the current buffer." t) (autoload 'counsel-semantic-or-imenu "counsel" nil t) (autoload 'counsel-outline "counsel" "Jump to an outline heading with completion." t) (autoload 'counsel-ibuffer "counsel" "Use ibuffer to switch to another buffer.
+NAME specifies the name of the buffer (defaults to \"*Ibuffer*\").
+
+(fn &optional NAME)" t) (autoload 'counsel-switch-to-shell-buffer "counsel" "Switch to a shell buffer, or create one." t) (autoload 'counsel-unicode-char "counsel" "Insert COUNT copies of a Unicode character at point.
+COUNT defaults to 1.
+
+(fn &optional COUNT)" t) (autoload 'counsel-colors-emacs "counsel" "Show a list of all supported colors for a particular frame.
+
+You can insert or kill the name or hexadecimal RGB value of the
+selected color." t) (autoload 'counsel-colors-web "counsel" "Show a list of all W3C web colors for use in CSS.
+
+You can insert or kill the name or hexadecimal RGB value of the
+selected color." t) (autoload 'counsel-fonts "counsel" "Show a list of all supported font families for a particular frame.
+
+You can insert or kill the name of the selected font." t) (autoload 'counsel-kmacro "counsel" "Interactively choose and execute a keyboard macro.
+
+With a prefix argument, execute the macro that many times.
+
+Macros are executed using their respective `kmacro-counter' value and
+counter format; these values are also displayed next to each completion
+candidate.
+
+The default actions include the ability to copy one macro's counter
+value or format as the basis for another macro execution or definition.
+
+The following key bindings are also available:
+\\{counsel-kmacro-map}" t) (autoload 'counsel-geiser-doc-look-up-manual "counsel" "Search Scheme documentation." t) (autoload 'counsel-rhythmbox "counsel" "Choose a song from the Rhythmbox library to play or enqueue.
+
+(fn &optional ARG)" t) (autoload 'counsel-linux-app "counsel" "Launch a Linux desktop application, similar to Alt-<F2>.
+When ARG is non-nil, ignore NoDisplay property in *.desktop files.
+
+(fn &optional ARG)" t) (autoload 'counsel-wmctrl "counsel" "Select a desktop window using wmctrl." t) (autoload 'counsel-switch-buffer "counsel" "Switch to another buffer.
+Display a preview of the selected ivy completion candidate buffer
+in the current window." t) (autoload 'counsel-switch-buffer-other-window "counsel" "Switch to another buffer in another window.
+Display a preview of the selected ivy completion candidate buffer
+in the current window." t) (autoload 'counsel-compile "counsel" "Call `compile' completing with smart suggestions, optionally for DIR.
+
+Additional actions:
+
+\\{counsel-compile-map}
+
+(fn &optional DIR)" t) (autoload 'counsel-compile-env "counsel" "Update `counsel-compile-env' interactively." t) (autoload 'counsel-compilation-errors "counsel" "Compilation errors." t) (autoload 'counsel-flycheck "counsel" "Flycheck errors." t) (defvar counsel-mode nil "Non-nil if counsel mode is enabled.
+See the `counsel-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `counsel-mode'.") (custom-autoload 'counsel-mode "counsel" nil) (autoload 'counsel-mode "counsel" "Toggle Counsel mode on or off.
+Turn Counsel mode on if ARG is positive, off otherwise. Counsel
+mode remaps built-in emacs functions that have counsel
+replacements.
+
+Local bindings (`counsel-mode-map'):
+\\{counsel-mode-map}
+
+(fn &optional ARG)" t) (register-definition-prefixes "counsel" '("counsel-" "ivy-function-called-at-point")) (provide 'counsel-autoloads)) "ivy-rich" ((ivy-rich-autoloads ivy-rich) (defvar ivy-rich-mode nil "Non-nil if Ivy-Rich mode is enabled.
+See the `ivy-rich-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `ivy-rich-mode'.") (custom-autoload 'ivy-rich-mode "ivy-rich" nil) (autoload 'ivy-rich-mode "ivy-rich" "Toggle ivy-rich mode globally.
+
+This is a global minor mode.  If called interactively, toggle the
+`Ivy-Rich mode' mode.  If the prefix argument is positive, enable the
+mode, and if it is zero or negative, disable the mode.
+
+If called from Lisp, toggle the mode if ARG is `toggle'.  Enable the
+mode if ARG is nil, omitted, or is a positive number.  Disable the mode
+if ARG is a negative number.
+
+To check whether the minor mode is enabled in the current buffer,
+evaluate `(default-value \\='ivy-rich-mode)'.
+
+The mode's hook is called both when the mode is enabled and when it is
+disabled.
+
+(fn &optional ARG)" t) (autoload 'ivy-rich-reload "ivy-rich") (defvar ivy-rich-project-root-cache-mode nil "Non-nil if Ivy-Rich-Project-Root-Cache mode is enabled.
+See the `ivy-rich-project-root-cache-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `ivy-rich-project-root-cache-mode'.") (custom-autoload 'ivy-rich-project-root-cache-mode "ivy-rich" nil) (autoload 'ivy-rich-project-root-cache-mode "ivy-rich" "Toggle ivy-rich-root-cache-mode globally.
+
+This is a global minor mode.  If called interactively, toggle the
+`Ivy-Rich-Project-Root-Cache mode' mode.  If the prefix argument is
+positive, enable the mode, and if it is zero or negative, disable the
+mode.
+
+If called from Lisp, toggle the mode if ARG is `toggle'.  Enable the
+mode if ARG is nil, omitted, or is a positive number.  Disable the mode
+if ARG is a negative number.
+
+To check whether the minor mode is enabled in the current buffer,
+evaluate `(default-value \\='ivy-rich-project-root-cache-mode)'.
+
+The mode's hook is called both when the mode is enabled and when it is
+disabled.
+
+(fn &optional ARG)" t) (register-definition-prefixes "ivy-rich" '("ivy-rich-")) (provide 'ivy-rich-autoloads)) "all-the-icons" ((all-the-icons-autoloads all-the-icons all-the-icons-faces) (autoload 'all-the-icons-icon-for-dir "all-the-icons" "Get the formatted icon for DIR.
+ARG-OVERRIDES should be a plist containining `:height',
+`:v-adjust' or `:face' properties like in the normal icon
+inserting functions.
+
+Note: You want chevron, please use `all-the-icons-icon-for-dir-with-chevron'.
+
+(fn DIR &rest ARG-OVERRIDES)") (autoload 'all-the-icons-icon-for-file "all-the-icons" "Get the formatted icon for FILE.
+ARG-OVERRIDES should be a plist containining `:height',
+`:v-adjust' or `:face' properties like in the normal icon
+inserting functions.
+
+(fn FILE &rest ARG-OVERRIDES)") (autoload 'all-the-icons-icon-for-mode "all-the-icons" "Get the formatted icon for MODE.
+ARG-OVERRIDES should be a plist containining `:height',
+`:v-adjust' or `:face' properties like in the normal icon
+inserting functions.
+
+(fn MODE &rest ARG-OVERRIDES)") (autoload 'all-the-icons-icon-for-url "all-the-icons" "Get the formatted icon for URL.
+If an icon for URL isn't found in `all-the-icons-url-alist', a globe is used.
+ARG-OVERRIDES should be a plist containining `:height',
+`:v-adjust' or `:face' properties like in the normal icon
+inserting functions.
+
+(fn URL &rest ARG-OVERRIDES)") (autoload 'all-the-icons-install-fonts "all-the-icons" "Helper function to download and install the latests fonts based on OS.
+When PFX is non-nil, ignore the prompt and just install
+
+(fn &optional PFX)" t) (autoload 'all-the-icons-insert "all-the-icons" "Interactive icon insertion function.
+When Prefix ARG is non-nil, insert the propertized icon.
+When FAMILY is non-nil, limit the candidates to the icon set matching it.
+
+(fn &optional ARG FAMILY)" t) (register-definition-prefixes "all-the-icons" '("all-the-icons-")) (provide 'all-the-icons-autoloads)) "all-the-icons-ivy-rich" ((all-the-icons-ivy-rich-autoloads all-the-icons-ivy-rich) (defvar all-the-icons-ivy-rich-mode nil "Non-nil if All-The-Icons-Ivy-Rich mode is enabled.
+See the `all-the-icons-ivy-rich-mode' command
+for a description of this minor mode.
+Setting this variable directly does not take effect;
+either customize it (see the info node `Easy Customization')
+or call the function `all-the-icons-ivy-rich-mode'.") (custom-autoload 'all-the-icons-ivy-rich-mode "all-the-icons-ivy-rich" nil) (autoload 'all-the-icons-ivy-rich-mode "all-the-icons-ivy-rich" "Better experience with icons for ivy.
+
+This is a global minor mode.  If called interactively, toggle the
+`All-The-Icons-Ivy-Rich mode' mode.  If the prefix argument is positive,
+enable the mode, and if it is zero or negative, disable the mode.
+
+If called from Lisp, toggle the mode if ARG is `toggle'.  Enable the
+mode if ARG is nil, omitted, or is a positive number.  Disable the mode
+if ARG is a negative number.
+
+To check whether the minor mode is enabled in the current buffer,
+evaluate `(default-value \\='all-the-icons-ivy-rich-mode)'.
+
+The mode's hook is called both when the mode is enabled and when it is
+disabled.
+
+(fn &optional ARG)" t) (autoload 'all-the-icons-ivy-rich-reload "all-the-icons-ivy-rich" "Reload `all-the-icons-ivy-rich'." t) (register-definition-prefixes "all-the-icons-ivy-rich" '("all-the-icons-ivy-rich-")) (provide 'all-the-icons-ivy-rich-autoloads))))
+
+#s(hash-table test eq data (org-elpa #s(hash-table test equal data (version (16 "https://github.com/emacs-straight/org-mode.git") "use-package" nil "bind-key" nil "evil" nil "cl-lib" nil "goto-chg" nil "evil-collection" nil "evil-tutor" nil "gruvbox-theme" nil "autothemer" nil "dash" nil "general" nil "which-key" nil "indent-guide" nil "ebuild-mode" nil "nix-mode" nil "magit-section" nil "compat" nil "cond-let" nil "llama" nil "seq" nil "reformatter" nil "transient" nil "toc-org" nil "org-bullets" nil "sudo-edit" nil "counsel" nil "ivy" nil "swiper" nil "all-the-icons-ivy-rich" nil "ivy-rich" nil "all-the-icons" nil)) melpa #s(hash-table test equal data (version 3 "use-package" nil "bind-key" nil "evil" (evil :type git :files (:defaults "doc/build/texinfo/evil.texi" (:exclude "evil-test-helpers.el") "evil-pkg.el") :host github :repo "emacs-evil/evil") "cl-lib" nil "goto-chg" (goto-chg :type git :host github :repo "emacs-evil/goto-chg") "evil-collection" (evil-collection :type git :files (:defaults "modes" "evil-collection-pkg.el") :host github :repo "emacs-evil/evil-collection") "evil-tutor" (evil-tutor :type git :files (:defaults "tutor.txt" "evil-tutor-pkg.el") :host github :repo "syl20bnr/evil-tutor") "gruvbox-theme" (gruvbox-theme :type git :host github :repo "greduan/emacs-theme-gruvbox") "autothemer" (autothemer :type git :host github :repo "ocodo/autothemer") "dash" (dash :type git :files ("dash.el" "dash.texi" "dash-pkg.el") :host github :repo "magnars/dash.el") "general" (general :type git :host github :repo "noctuid/general.el") "which-key" nil "indent-guide" (indent-guide :type git :host github :repo "zk-phi/indent-guide") "ebuild-mode" nil "nix-mode" (nix-mode :type git :files (:defaults (:exclude "nix-company.el" "nix-mode-mmm.el") "nix-mode-pkg.el") :host github :repo "NixOS/nix-mode") "magit-section" (magit-section :type git :files ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el") :host github :repo "magit/magit") "compat" nil "cond-let" (cond-let :type git :host github :repo "tarsius/cond-let") "llama" (llama :type git :files ("llama.el" ".dir-locals.el" "llama-pkg.el") :host github :repo "tarsius/llama") "seq" nil "reformatter" (reformatter :type git :host github :repo "purcell/emacs-reformatter") "transient" (transient :type git :host github :repo "magit/transient") "toc-org" (toc-org :type git :host github :repo "snosov1/toc-org") "org-bullets" (org-bullets :type git :host github :repo "integral-dw/org-bullets") "sudo-edit" (sudo-edit :type git :host github :repo "nflath/sudo-edit") "counsel" (counsel :type git :files ("counsel.el" "counsel-pkg.el") :host github :repo "abo-abo/swiper") "ivy" (ivy :type git :files (:defaults "doc/ivy-help.org" (:exclude "swiper.el" "counsel.el" "ivy-hydra.el" "ivy-avy.el") "ivy-pkg.el") :host github :repo "abo-abo/swiper") "swiper" (swiper :type git :files ("swiper.el" "swiper-pkg.el") :host github :repo "abo-abo/swiper") "all-the-icons-ivy-rich" (all-the-icons-ivy-rich :type git :host github :repo "seagle0128/all-the-icons-ivy-rich") "ivy-rich" (ivy-rich :type git :host github :repo "Yevgnen/ivy-rich") "all-the-icons" (all-the-icons :type git :files (:defaults "data" "all-the-icons-pkg.el") :host github :repo "domtronn/all-the-icons.el"))) gnu-elpa-mirror #s(hash-table test equal data (version 3 "use-package" (use-package :type git :host github :repo "emacs-straight/use-package" :files ("*" (:exclude ".git"))) "bind-key" (bind-key :type git :host github :repo "emacs-straight/bind-key" :files ("*" (:exclude ".git"))) "cl-lib" nil "which-key" (which-key :type git :host github :repo "emacs-straight/which-key" :files ("*" (:exclude ".git"))) "ebuild-mode" nil "compat" (compat :type git :host github :repo "emacs-straight/compat" :files ("*" (:exclude ".git"))) "seq" (seq :type git :host github :repo "emacs-straight/seq" :files ("*" (:exclude ".git"))))) nongnu-elpa #s(hash-table test equal data (version (5 "https://github.com/emacsmirror/nongnu_elpa.git") "cl-lib" nil "ebuild-mode" (ebuild-mode :repo "https://anongit.gentoo.org/git/proj/ebuild-mode.git"))) el-get #s(hash-table test equal data (version 2 "cl-lib" nil)) emacsmirror-mirror #s(hash-table test equal data (version 2 "cl-lib" nil))))
+
+("all-the-icons" "ivy-rich" "all-the-icons-ivy-rich" "swiper" "ivy" "counsel" "org-bullets" "toc-org" "transient" "reformatter" "seq" "llama" "cond-let" "compat" "magit-section" "nix-mode" "ebuild-mode" "general" "which-key" "dash" "autothemer" "gruvbox-theme" "indent-guide" "evil-tutor" "evil-collection" "nadvice" "goto-chg" "cl-lib" "evil" "bind-key" "use-package" "emacsmirror-mirror" "el-get" "nongnu-elpa" "gnu-elpa-mirror" "melpa" "org-elpa" "emacs" "straight")
 
 t
