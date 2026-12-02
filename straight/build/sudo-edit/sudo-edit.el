@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/sudo-edit/sudo-edit.el

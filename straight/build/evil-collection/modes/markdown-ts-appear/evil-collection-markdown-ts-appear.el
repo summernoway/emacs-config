@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/evil-collection/modes/markdown-ts-appear/evil-collection-markdown-ts-appear.el

@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/frame-local/frame-local.el
