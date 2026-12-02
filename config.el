@@ -31,6 +31,9 @@
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
 
+;; tabs
+(global-tab-line-mode t)
+
 ;; line numbers
 (global-display-line-numbers-mode 1)
 (global-visual-line-mode t)
@@ -49,21 +52,21 @@
   :hook (dired-mode . (lambda () (all-the-icons-dired-mode t)))) 
 
 ;; install and load gruvbox
-(use-package gruvbox-theme :straight t)
-(load-theme 'gruvbox-dark-medium t)
+(use-package adwaita-dark-theme :straight t)
+(load-theme 'adwaita-dark t)
 
 ;; sets default and variable fonts to jbm nerd
 (set-face-attribute 'default nil
-  :font "JetBrainsMono Nerd Font"
-  :height 110
+  :font "Adwaita Mono"
+  :height 120
   :weight 'medium)
 (set-face-attribute 'variable-pitch nil
-  :font "JetBrainsMono Nerd Font"
-  :height 110
+  :font "Adwaita Sans"
+  :height 120
   :weight 'medium)
 (set-face-attribute 'fixed-pitch nil
-  :font "JetBrainsMono Nerd Font"
-  :height 110
+  :font "Adwaita Mono"
+  :height 120
   :weight 'medium)
 
 ;; locks comments to italic
@@ -73,7 +76,7 @@
   :slant 'italic)
 
 ;; fixes stuff with emacs clients
-(add-to-list 'default-frame-alist '(font. "JetBrainsMono Nerd Font-12"))
+(add-to-list 'default-frame-alist '(font. "Adwaita Mono-12"))
 
 (use-package which-key :straight t
       :init
@@ -264,13 +267,10 @@
   (setq dashboard-set-file-icons t)
   (setq dashboard-banner-logo-title "help me")
   (setq dashboard-startup-banner 'logo) ;; use standard emacs logo as banner
-  ;;(setq dashboard-startup-banner "~/Pictures/emacs-dash.png")  ;; use custom image as banner
-  (setq dashboard-center-content nil) ;; set to 't' for centered content
-  (setq dashboard-items '((recents . 5)
-                          (agenda . 5 )
-                          (bookmarks . 3)
-                          (projects . 3)
-                          (registers . 3)))
+  (setq dashboard-center-content t) ;; set to 't' for centered content
+  (setq dashboard-items '((recents . 5 )
+                          (bookmarks . 5)
+                          (projects . 5)))
   :custom
   (dashboard-modify-heading-icons '((recents . "file-text")
                                     (bookmarks . "book")))
@@ -278,24 +278,23 @@
   (dashboard-setup-startup-hook))
 
 (use-package dired-open :straight t
-  :config
-  (setq dired-open-extensions '(("gif" . "feh")
-                                ("jpg" . "feh")
-                                ("png" . "feh")
-                                ("mkv" . "mpv")
-                                ("mp4" . "mpv"))))
+    :config
+    (setq dired-open-extensions '(("gif" . "feh")
+                                  ("jpg" . "feh")
+                                  ("png" . "feh")
+                                  ("mkv" . "mpv")
+                                  ("mp4" . "mpv"))))
 
-(use-package peep-dired :straight t
-  :after dired
-  :hook (evil-normalize-keymaps . peep-dired-hook)
-  :config
-    (evil-define-key 'normal dired-mode-map (kbd "h") 'dired-up-directory)
-    (evil-define-key 'normal dired-mode-map (kbd "l") 'dired-open-file) ; use dired-find-file instead if not using dired-open package
-    (evil-define-key 'normal peep-dired-mode-map (kbd "j") 'peep-dired-next-file)
-    (evil-define-key 'normal peep-dired-mode-map (kbd "k") 'peep-dired-prev-file)
-)
-
-;;(add-hook 'peep-dired-hook 'evil-normalize-keymaps)
+    (use-package peep-dired :straight t
+    :after dired
+    :config
+    (add-hook 'peep-dired-hook 'evil-normalize-keymaps)
+        (evil-define-key 'normal dired-mode-map (kbd "h") #'dired-up-directory)
+        (evil-define-key 'normal dired-mode-map (kbd "l") #'dired-open-file) ; use dired-find-file instead if not using dired-open package
+        (evil-define-key 'normal peep-dired-mode-map (kbd "j") #'peep-dired-next-file)
+        (evil-define-key 'normal peep-dired-mode-map (kbd "k") #'peep-dired-prev-file)
+    )
+(add-hook 'dired-mode-hook 'auto-revert-mode)
 
 (use-package neotree :straight t
   :config
