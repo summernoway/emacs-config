@@ -57,16 +57,16 @@
 
 ;; sets default and variable fonts to jbm nerd
 (set-face-attribute 'default nil
-  :font "Adwaita Mono"
-  :height 120
+  :font "UbuntuMono Nerd Font"
+  :height 140
   :weight 'medium)
 (set-face-attribute 'variable-pitch nil
-  :font "Adwaita Sans"
-  :height 120
+  :font "Ubuntu Nerd Font"
+  :height 140
   :weight 'medium)
 (set-face-attribute 'fixed-pitch nil
-  :font "Adwaita Mono"
-  :height 120
+  :font "UbuntuMono Nerd Font"
+  :height 140
   :weight 'medium)
 
 ;; locks comments to italic
@@ -76,7 +76,7 @@
   :slant 'italic)
 
 ;; fixes stuff with emacs clients
-(add-to-list 'default-frame-alist '(font. "Adwaita Mono-12"))
+(add-to-list 'default-frame-alist '(font. "UbuntuMono Nerd Font-14"))
 
 (use-package which-key :straight t
       :init
@@ -140,7 +140,8 @@
       "w K" '(buf-move-up :wk "Buffer move up")
       "w L" '(buf-move-right :wk "Buffer move right")  
     
-      "tt" '(vterm-toggle :wk "opens a shell")
+      "tt" '(vterm :wk "opens a shell")
+      "tv" '(vterm-toggle :wk "opens a shell at the bottom")
 
       "rr" '(summer/reload-config :wk "reload emacs config")
       ))

@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/llama/.dir-locals.el

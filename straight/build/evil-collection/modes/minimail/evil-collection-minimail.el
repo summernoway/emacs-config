@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/evil-collection/modes/minimail/evil-collection-minimail.el

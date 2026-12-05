@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/seq/seq-25.el

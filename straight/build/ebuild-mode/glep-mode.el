@@ -1,1 +1,0 @@
-/home/summer/.emacs.d/straight/repos/ebuild-mode/glep-mode.el
