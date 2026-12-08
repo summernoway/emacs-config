@@ -442,7 +442,7 @@ Configures a "leader-key" (space) and what each keyboard shortcut does (by execu
       "wK" '(buf-move-up :wk "Buffer move up")
       "wL" '(buf-move-right :wk "Buffer move right")  
     
-      "tt" '(eshell :wk "opens a shell")
+      "tt" '(vterm-toggle :wk "opens a shell")
 
       "rr" '(summer/reload-config :wk "reload emacs config")
       ))
