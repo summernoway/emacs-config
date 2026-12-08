@@ -379,55 +379,85 @@ Package which allows configuration and implementation of custom keyboard shortcu
 Configures a "leader-key" (space) and what each keyboard shortcut does (by executing a command). 
 
 #+begin_src emacs-lisp
-      (spc/leader-keys
-        "." '(find-file :wk "find file")
-        
-        "b" '(:ignore t :wk "buffer")
-        "bb" '(switch-to-buffer :wk "Switch buffer")
-        "bk" '(kill-current-buffer :wk "Kill this buffer")
-        "bn" '(next-buffer :wk "Next buffer")
-        "bp" '(previous-buffer :wk "Previous buffer")
-        "br" '(revert-buffer :wk "Reload buffer")
-
-        "c" '(:ignore t :wk "open stuff")
-        "cc" '(summer/open-config :wk "Open Config File")
-        "cd" '(dired-jump :wk "Open Dired in current dir")
-        "cl" '(summer/open-last-file :wk "Last opened file")
-        "cp" '(summer/open-projects :wk "Open Projects folder")
-        "cr" '(counsel-recentf :wk "Find recent files") 
-        "cn" '(neotree-toggle :wk "toggle neotree")
-
-        "w" '(:ignore t :wk "window manipulation")
-        "ww" '(evil-window-delete :wk "close this window") 
-        ;; splits
-        "wn" '(evil-window-new :wk "new window")
-        "ws" '(evil-window-split :wk "horizontal split window")
-        "wv" '(evil-window-vsplit :wk "vertical split window")
-        ;; motions
-        "wh" '(evil-window-left :wk "window left")
-        "wj" '(evil-window-down :wk "window down")
-        "wk" '(evil-window-up :wk "window up")
-        "wl" '(evil-window-right :wk "window right")
-        ;; move windows
-        "wH" '(buf-move-left :wk "Buffer move left")
-        "wJ" '(buf-move-down :wk "Buffer move down")
-        "wK" '(buf-move-up :wk "Buffer move up")
-        "wL" '(buf-move-right :wk "Buffer move right")  
+    (spc/leader-keys
+      "." '(find-file :wk "find file")
       
-        "tt" '(vterm :wk "opens a shell")
+      ;; buffer management
+      "b" '(:ignore t :wk "buffer")
+      "bb" '(switch-to-buffer :wk "Switch buffer")
+      "bk" '(kill-current-buffer :wk "Kill this buffer")
+      "bn" '(next-buffer :wk "Next buffer")
+      "bp" '(previous-buffer :wk "Previous buffer")
+      "br" '(revert-buffer :wk "Reload buffer")
 
-        "rr" '(summer/reload-config :wk "reload emacs config")
-        ))
+      ;; stuff to do with navigating directories
+      "c" '(:ignore t :wk "open stuff")
+      "cc" '(summer/open-config :wk "Open Config File")
+      "cd" '(dired-jump :wk "Open Dired in current dir")
+      "cl" '(summer/open-last-file :wk "Last opened file")
+      "cp" '(summer/open-projects :wk "Open Projects folder")
+      "cr" '(counsel-recentf :wk "Find recent files") 
+      "cn" '(neotree-toggle :wk "toggle neotree")
 
-    ;; not general, but a custom bind for zooming in and out
-      (global-set-key (kbd "C-=") 'text-scale-increase)
-      (global-set-key (kbd "C--") 'text-scale-decrease)
-      (global-set-key (kbd "<C-wheel-up>") 'text-scale-increase)
-      (global-set-key (kbd "<C-wheel-down>") 'text-scale-decrease)
+      ;; git (via magit)
+      "g" '(:ignore t :wk "Git")    
+      "g /" '(magit-displatch :wk "Magit dispatch")
+      "g ." '(magit-file-displatch :wk "Magit file dispatch")
+      "g b" '(magit-branch-checkout :wk "Switch branch")
+      "g c" '(:ignore t :wk "Create") 
+      "g c b" '(magit-branch-and-checkout :wk "Create branch and checkout")
+      "g c c" '(magit-commit-create :wk "Create commit")
+      "g c f" '(magit-commit-fixup :wk "Create fixup commit")
+      "g C" '(magit-clone :wk "Clone repo")
+      "g f" '(:ignore t :wk "Find") 
+      "g f c" '(magit-show-commit :wk "Show commit")
+      "g f f" '(magit-find-file :wk "Magit find file")
+      "g f g" '(magit-find-git-config-file :wk "Find gitconfig file")
+      "g F" '(magit-fetch :wk "Git fetch")
+      "g g" '(magit-status :wk "Magit status")
+      "g i" '(magit-init :wk "Initialize git repo")
+      "g l" '(magit-log-buffer-file :wk "Magit buffer log")
+      "g p" '(magit-pull :wk "Magit Pull")
+      "g P" '(magit-push :wk "Magit Push")
+      "g r" '(vc-revert :wk "Git revert file")
+      "g s" '(magit-stage-file :wk "Git stage file")
+      "g t" '(git-timemachine :wk "Git time machine")
+      "g u" '(magit-stage-file :wk "Git unstage file")
+      
+      ;; window manipulation/navigation
+      "w" '(:ignore t :wk "window manipulation")
+      "ww" '(evil-window-delete :wk "close this window") 
+      ;; splits
+      "wn" '(evil-window-new :wk "new window")
+      "ws" '(evil-window-split :wk "horizontal split window")
+      "wv" '(evil-window-vsplit :wk "vertical split window")
+      ;; motions
+      "wh" '(evil-window-left :wk "window left")
+      "wj" '(evil-window-down :wk "window down")
+      "wk" '(evil-window-up :wk "window up")
+      "wl" '(evil-window-right :wk "window right")
+      ;; move windows
+      "wH" '(buf-move-left :wk "Buffer move left")
+      "wJ" '(buf-move-down :wk "Buffer move down")
+      "wK" '(buf-move-up :wk "Buffer move up")
+      "wL" '(buf-move-right :wk "Buffer move right")  
+    
+      "tt" '(eshell :wk "opens a shell")
 
-  ;; Ensure paste keys use vterm's yank function (fixes pasting in vterm).
-  (evil-define-key 'normal vterm-mode-map (kbd "p") #'vterm-yank)
-  (evil-define-key 'normal vterm-mode-map (kbd "P") #'vterm-yank) 
+      "rr" '(summer/reload-config :wk "reload emacs config")
+      ))
+
+  ;; not general, but a custom bind for zooming in and out
+    (global-set-key (kbd "C-=") 'text-scale-increase)
+    (global-set-key (kbd "C--") 'text-scale-decrease)
+    (global-set-key (kbd "<C-wheel-up>") 'text-scale-increase)
+    (global-set-key (kbd "<C-wheel-down>") 'text-scale-decrease)
+    (global-set-key (kbd "<M-return>") 'counsel-M-x)
+    (global-set-key [escape] 'keyboard-escape-quit) 
+
+  ;; Ensure paste keys use vterm's yank function
+    (evil-define-key 'normal vterm-mode-map (kbd "p") #'vterm-yank)
+    (evil-define-key 'normal vterm-mode-map (kbd "P") #'vterm-yank) 
 #+end_src
 
 ** Helper functions (used for keybinds above)
