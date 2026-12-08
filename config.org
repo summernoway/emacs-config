@@ -69,11 +69,14 @@ Same package manager that's used in DOOM EMACS. Most reproducable and flexible m
 VIM motions are life. Makes working on ergo/split keyboards much easier.
 
 #+begin_src emacs-lisp
-  (use-package evil 
+  (use-package evil
     :init
-    (evil-mode))
+    (setq evil-want-integration t
+  	evil-want-keybinding nil)
+    (evil-mode 1))
   (use-package evil-collection
     :after evil
+    :config
     (evil-collection-init))
   (use-package evil-tutor)
 #+end_src
