@@ -448,7 +448,7 @@ Configures a "leader-key" (space) and what each keyboard shortcut does (by execu
       "tt" '(vterm-toggle :wk "opens a shell")
 
       "rr" '(summer/reload-config :wk "reload emacs config")
-      ))
+      )
 
   ;; not general, but a custom bind for zooming in and out
     (global-set-key (kbd "C-=") 'text-scale-increase)
